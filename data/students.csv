@@ -1,0 +1,7 @@
+Student_ID,Name,Course_Grade,Major,Enrollment_Status,Date_Enrolled
+1001,Alice Johnson,88.5,CS,Complete,2023-08-25
+1002,Bob Williams,92.0,Math,In Progress,2023/08/27
+1003,Charlie Brown,,Physics,Complete,2023-09-01
+1001,Alice Johnson,88.5,CS,Complete,2023-08-25
+1004,Eve Davis,75.2,biology,In Progress,2023/09/05
+1005,David Lee,95.8,NaN,Complete,2023-09-10
